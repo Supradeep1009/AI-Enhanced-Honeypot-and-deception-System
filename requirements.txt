@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+asyncssh
+google-genai
+python-dotenv
+python-multipart
+requests
